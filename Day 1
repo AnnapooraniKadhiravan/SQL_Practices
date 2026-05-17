@@ -1,0 +1,25 @@
+DBMS, CREATE DATABASE, CREATE TABLE
+
+Data - Every detail about an object is data
+Database - Stores huge collection of data from various resource
+DBMS - Database Management System -> Manages huge data
+SQL - Structured Query Language - helps in takking to DB to get required data
+Server - help with Live database (server available 24/7 and can be cloud/ physical)
+
+Data -> Database -> DBMS [SQL is used to communicate among them]
+
+Create DB
+Syntax : CREATE DATABASE database_name;
+Query : CREATE DATABASE Products;
+
+Create Table
+SYNTAX : create table table_name;
+Query : create table Employees(
+constraints...
+);
+
+CREATE TABLE employee(
+id INT NOT NULL,
+name varchar(50),
+salary real 
+);
